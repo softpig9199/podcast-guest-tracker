@@ -1,0 +1,9 @@
+# Secrets
+.podguest.json
+
+# Database
+.podguest.db
+
+# Python
+__pycache__/
+*.pyc
